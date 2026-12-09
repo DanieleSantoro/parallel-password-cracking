@@ -11,3 +11,4 @@ a.out
 # Dataset grandi (es. RockYou) — non vanno su git
 *.txt
 !requirements*.txt
+rockyou.txt
